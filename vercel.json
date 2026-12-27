@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "fluid": true,
+  "crons": [
+    {
+      "path": "/v1/cron/low-stock",
+      "schedule": "0 4 * * *"
+    }
+  ]
+}
