@@ -83,9 +83,10 @@ Sales, purchases, and production run as **single Postgres transactions** (`creat
 ## Vercel
 
 1. Import the `API-Baitulkham` GitHub repo.
-2. Set the same env vars as `.env.example`.
-3. Deploy. Vercel detects Express from `src/index.ts` (`export default app`).
-4. Fluid compute is enabled in `vercel.json`.
+2. Set the same env vars as `.env.example`. Also set `CORS_ORIGINS` to the deployed POS URL.
+3. Framework Preset must be **Express**. `vercel.json` sets `"framework": "express"`. Do not set Output Directory to `public`.
+4. Deploy. The Express entry is `src/index.ts` (`export default app`).
+5. Fluid compute is enabled in `vercel.json`.
 5. Prefer the same region for Vercel, Supabase, and Upstash (Mumbai `bom1` / `ap-south-1` is closest to Pakistan).
 
 Do **not** open a raw Postgres TCP pool from this API. Serverless freeze/thaw makes pooled sockets go stale. `supabase-js` uses HTTPS and Supabase’s own pooler, which is the supported serverless path.
