@@ -1,0 +1,3576 @@
+[
+  {
+    "page": 1,
+    "name": "Talmeen",
+    "nameUr": "تلمین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Price-list name; confirm spelling"
+  },
+  {
+    "page": 1,
+    "name": "Afghan",
+    "nameUr": "افغان",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named item on the price list"
+  },
+  {
+    "page": 1,
+    "name": "Al Rahab",
+    "nameUr": "الرہاب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Price-list name; confirm spelling"
+  },
+  {
+    "page": 1,
+    "name": "Manj",
+    "nameUr": "منج",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Price-list name; confirm spelling"
+  },
+  {
+    "page": 1,
+    "name": "Premium bottle",
+    "nameUr": "قیمتی والی بوتل",
+    "type": "TRADE_ITEM",
+    "segment": "ACCESSORY",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Sold bottle on the price list"
+  },
+  {
+    "page": 1,
+    "name": "Cap",
+    "nameUr": "کیپ",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Cap on the price list"
+  },
+  {
+    "page": 1,
+    "name": "Al Farooq cap code 65",
+    "nameUr": "الفاروق کیپ کوڈ 65",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Cap code; name may be الفاروق"
+  },
+  {
+    "page": 1,
+    "name": "Al Oud cap code 56",
+    "nameUr": "العود کیپ کوڈ 56",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Cap code on the price list"
+  },
+  {
+    "page": 1,
+    "name": "Al Oud cap code 57",
+    "nameUr": "العود کیپ کوڈ 57",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Cap code on the price list"
+  },
+  {
+    "page": 1,
+    "name": "Al Oud cap code 50",
+    "nameUr": "العود کیپ کوڈ 50",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Cap code on the price list"
+  },
+  {
+    "page": 1,
+    "name": "Al Oud cap code 54",
+    "nameUr": "العود کیپ کوڈ 54",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Cap code on the price list"
+  },
+  {
+    "page": 1,
+    "name": "Al Oud cap code 52",
+    "nameUr": "العود کیپ کوڈ 52",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Cap code on the price list"
+  },
+  {
+    "page": 2,
+    "name": "Al Waoq",
+    "nameUr": "الواووق",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Name at top of stock page; confirm spelling"
+  },
+  {
+    "page": 2,
+    "name": "Bagri cap",
+    "nameUr": "بگڑی کیپ",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Cap name"
+  },
+  {
+    "page": 2,
+    "name": "Bin Kamal cap",
+    "nameUr": "بن کمال کیپ",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Cap name"
+  },
+  {
+    "page": 2,
+    "name": "Hawadar cap",
+    "nameUr": "ہوا دار کیپ",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Cap name"
+  },
+  {
+    "page": 2,
+    "name": "Makki special rumal",
+    "nameUr": "مکی خاص رومال",
+    "type": "TRADE_ITEM",
+    "segment": "ACCESSORY",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Rumal"
+  },
+  {
+    "page": 2,
+    "name": "Makki light rumal",
+    "nameUr": "مکی لائٹ والا رومال",
+    "type": "TRADE_ITEM",
+    "segment": "ACCESSORY",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Rumal"
+  },
+  {
+    "page": 2,
+    "name": "Rumal M",
+    "nameUr": "رومال M",
+    "type": "TRADE_ITEM",
+    "segment": "ACCESSORY",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Rumal size M"
+  },
+  {
+    "page": 2,
+    "name": "Rumal B large",
+    "nameUr": "رومال B بڑا",
+    "type": "TRADE_ITEM",
+    "segment": "ACCESSORY",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Rumal size B"
+  },
+  {
+    "page": 2,
+    "name": "Barkati cap",
+    "nameUr": "برکاتی کیپ",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Cap name"
+  },
+  {
+    "page": 2,
+    "name": "Zam Zam cap",
+    "nameUr": "زم زم کیپ",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Cap name"
+  },
+  {
+    "page": 2,
+    "name": "Tara cap",
+    "nameUr": "تارا کیپ",
+    "type": "TRADE_ITEM",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Cap name"
+  },
+  {
+    "page": 2,
+    "name": "Makki oud",
+    "nameUr": "مکی عود",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "tola",
+    "uncertain": false,
+    "note": "Bulk oud counted on the stock page"
+  },
+  {
+    "page": 2,
+    "name": "Oud",
+    "nameUr": "عود",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "tola",
+    "uncertain": false,
+    "note": "Bulk oud; several stock lines share this name"
+  },
+  {
+    "page": 3,
+    "name": "Murakkab Kaaba",
+    "nameUr": "مرکب کعبہ",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "tola",
+    "uncertain": false,
+    "note": "Compound / murakkab"
+  },
+  {
+    "page": 3,
+    "name": "Compound Kaaba plain",
+    "nameUr": "کمپاؤنڈ کعبہ سادہ",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "tola",
+    "uncertain": false,
+    "note": "Compound"
+  },
+  {
+    "page": 3,
+    "name": "Janamaz",
+    "nameUr": "جائے نماز",
+    "type": "TRADE_ITEM",
+    "segment": "ACCESSORY",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Prayer mat"
+  },
+  {
+    "page": 3,
+    "name": "Janamaz second line",
+    "nameUr": "جائے نماز دوسری لائن",
+    "type": "TRADE_ITEM",
+    "segment": "ACCESSORY",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Second janamaz line; confirm if a different size"
+  },
+  {
+    "page": 3,
+    "name": "Ihram",
+    "nameUr": "احرام",
+    "type": "TRADE_ITEM",
+    "segment": "ACCESSORY",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Ihram cloth"
+  },
+  {
+    "page": 3,
+    "name": "Ghilaf",
+    "nameUr": "غلاف",
+    "type": "TRADE_ITEM",
+    "segment": "ACCESSORY",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Cover / ghilaf"
+  },
+  {
+    "page": 3,
+    "name": "Bottle 3ml",
+    "nameUr": "بوتل 3ml",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing bottle",
+    "sizeLabel": "3ml"
+  },
+  {
+    "page": 3,
+    "name": "Bottle 6ml",
+    "nameUr": "بوتل 6ml",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing bottle",
+    "sizeLabel": "6ml"
+  },
+  {
+    "page": 3,
+    "name": "Bottle 12ml",
+    "nameUr": "بوتل 12ml",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing bottle",
+    "sizeLabel": "12ml"
+  },
+  {
+    "page": 3,
+    "name": "Bottle 24ml",
+    "nameUr": "بوتل 24ml",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing bottle",
+    "sizeLabel": "24ml"
+  },
+  {
+    "page": 3,
+    "name": "Room spray",
+    "nameUr": "روم سپرے",
+    "type": "FINISHED",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "May be shop-packed or bought ready"
+  },
+  {
+    "page": 4,
+    "name": "Aseel Lal",
+    "nameUr": "اصیل لال",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Aseel Jaman",
+    "nameUr": "اصیل جمن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Aseel Dham",
+    "nameUr": "اصیل دھم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Aseel Aala",
+    "nameUr": "اصیل اعلیٰ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Ehsaas",
+    "nameUr": "احساس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Al Rabab",
+    "nameUr": "الرباب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Al Bukhari",
+    "nameUr": "البخاری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Al Warqa",
+    "nameUr": "الورقہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Aseel",
+    "nameUr": "اصیل",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Al Taj",
+    "nameUr": "التاج",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Alif Zahra",
+    "nameUr": "الف زہرہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Afshan",
+    "nameUr": "افشان",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Airy Makki Sir",
+    "nameUr": "ایری مکی سر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Al Rehma Dabo",
+    "nameUr": "الرحمہ دبوہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Airaj Dubai",
+    "nameUr": "ایرج دہی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Afwa Makki Jammu",
+    "nameUr": "افواہ مکی جموں",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Rasakh Oud",
+    "nameUr": "رساخ عود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Aweez Kareeh",
+    "nameUr": "آویض کریہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Anoshi Gulab",
+    "nameUr": "انوشی گلاب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Ahmal Mitti",
+    "nameUr": "احمل مٹی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Anwari One",
+    "nameUr": "انوری ون",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Ankashi",
+    "nameUr": "انکشی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Ascalesi",
+    "nameUr": "اسکلیسی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Auj",
+    "nameUr": "اونج",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Aswak",
+    "nameUr": "اسواک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Al Faris",
+    "nameUr": "الفارس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Antrial O",
+    "nameUr": "انٹریل او",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Al Har",
+    "nameUr": "الہر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Amber Nasi Seer",
+    "nameUr": "انبر نسی سیر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Ahraseen",
+    "nameUr": "احرضین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Aish Jatash",
+    "nameUr": "ایش جاتش",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Antr Naqi Cream",
+    "nameUr": "انٹر نقی کریم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Arba Kastoor",
+    "nameUr": "اربع کٹور",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Amour Peach Burn",
+    "nameUr": "امور پچ برن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Azzaro Aala",
+    "nameUr": "آزارو اعلیٰ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Azzaro World",
+    "nameUr": "آزارو ورلڈ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Deedar Oud",
+    "nameUr": "دیدار عود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Saar Madina",
+    "nameUr": "صار مدینہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Barfani",
+    "nameUr": "برفانی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Blue City",
+    "nameUr": "بلیو سٹی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Black Chocolate",
+    "nameUr": "بلیک چاکلیٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Bagharat",
+    "nameUr": "بغارات",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Blue De Chill",
+    "nameUr": "بلیو ڈی چیل",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "B-H",
+    "nameUr": "B-H",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Samreen Black",
+    "nameUr": "سمرین بلیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Bachcha Neel",
+    "nameUr": "بچہ نیل",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Burn Samee",
+    "nameUr": "برن سمی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Blue Star",
+    "nameUr": "بلیو سٹار",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Neem Shell Oud",
+    "nameUr": "نیم شیل عود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Bakhoor Arab",
+    "nameUr": "بخور عرب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Bakhoor Saudi",
+    "nameUr": "بخور سعودی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Bakhoor Faraghish",
+    "nameUr": "بخور فراغش",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 4,
+    "name": "Blue Oud",
+    "nameUr": "بلیو عود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Blue Larki",
+    "nameUr": "بلیو لڑکی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Boss",
+    "nameUr": "بوس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Barkat",
+    "nameUr": "برکت",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Blue Faris",
+    "nameUr": "بلیو فارس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Blue Captain",
+    "nameUr": "بلیو کیپٹن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Blue Ajmal",
+    "nameUr": "بلیو اجمل",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Blue Dream",
+    "nameUr": "بلیو ڈریم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Blue Amber Amli",
+    "nameUr": "بلیو عنبر املی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Bilquis",
+    "nameUr": "بلقیس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Black Bvlgari",
+    "nameUr": "بلیک بلغاری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Blue Cochin",
+    "nameUr": "بلیو کوچین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Baghi Cochin",
+    "nameUr": "باغی کوچین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Blue Jeans",
+    "nameUr": "بلیو جینز",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Blue Berry",
+    "nameUr": "بلیو بیری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Black Afghani",
+    "nameUr": "بلیک افغانی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Toko",
+    "nameUr": "ٹوکو",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Dodo Black",
+    "nameUr": "ڈوڈو بلیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Bachcha Burn",
+    "nameUr": "بچہ برن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Budh Burn",
+    "nameUr": "بدھ برن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Batto Black",
+    "nameUr": "پٹو بلیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Burns",
+    "nameUr": "برنس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Loaiz Black",
+    "nameUr": "لوائز بلیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Burn Zaar",
+    "nameUr": "بری زار",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Playboy",
+    "nameUr": "پلے بوئے",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Profeci",
+    "nameUr": "پرو فیسی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Polo Sports",
+    "nameUr": "پولو سپورٹس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Fab Snow",
+    "nameUr": "فب سنو",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Marji Talab",
+    "nameUr": "مرجی طلاب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "F Rose India",
+    "nameUr": "فی روز انڈیا",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Nageen Leather",
+    "nameUr": "نگین لیدر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Faji Azal",
+    "nameUr": "فجی عزل",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Jazan Black",
+    "nameUr": "جازان بلیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Jazan Soshi",
+    "nameUr": "جازان سوشی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Jazan Zabi",
+    "nameUr": "جازان ذبی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Joop",
+    "nameUr": "جوپ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Joop Jump",
+    "nameUr": "جوپ جمپ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Taal",
+    "nameUr": "طال",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Jannat ul Baqi",
+    "nameUr": "جنت البقیع",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Jannat un Naeem",
+    "nameUr": "جنت النعیم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Jaguar",
+    "nameUr": "جیگوار",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Blue Mausam",
+    "nameUr": "بلیو موسم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Wasmeen",
+    "nameUr": "واسمین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Jail Umar",
+    "nameUr": "جیل عمر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Charlie Dank",
+    "nameUr": "چارلی ڈانک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Jastari",
+    "nameUr": "جسٹری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 5,
+    "name": "Joko Risk",
+    "nameUr": "جوکو رسک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Chambeli",
+    "nameUr": "چنبیلی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Cherry",
+    "nameUr": "چیری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Sana",
+    "nameUr": "صناع",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Tahir Sauda Makki",
+    "nameUr": "طاہر سودا مکی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Tahir un Nisa",
+    "nameUr": "طاہر النساء",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Hasan Dost",
+    "nameUr": "حسن دوست",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Kumar K",
+    "nameUr": "کمار کے",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Kaaba",
+    "nameUr": "کعبہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Dirham",
+    "nameUr": "درہم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Dirham USP",
+    "nameUr": "درہم یو ایس پی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Fawad",
+    "nameUr": "فواد",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Fauj Bak",
+    "nameUr": "فوج بیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Fauj Solace",
+    "nameUr": "فوج سولس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Deep Love",
+    "nameUr": "DEEP LOVE",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Defender",
+    "nameUr": "ڈیفینڈر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Drill",
+    "nameUr": "ڈریل",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "DY Code",
+    "nameUr": "ڈی وائی کوڈ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Design Blue",
+    "nameUr": "ڈیزائن بلیو",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Dental Brunton",
+    "nameUr": "ڈینٹل برنٹون",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Dental Diesel",
+    "nameUr": "ڈینٹل ڈیزل",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Rouge Talab",
+    "nameUr": "روج طلاب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Raja Open",
+    "nameUr": "راجہ اوپن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Riaz ul Jannah",
+    "nameUr": "ریاض الجنہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Rooh ul Malik",
+    "nameUr": "روح الملک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Royal Rasasi",
+    "nameUr": "رائٹل الرصاصی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Rasheed",
+    "nameUr": "رشید",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Royal Mirage",
+    "nameUr": "رائٹل میرج",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Raid Him",
+    "nameUr": "رید ہم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Rasheda Rays",
+    "nameUr": "راشیہ ریز",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Romance Ramasi",
+    "nameUr": "رومانس رما صی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Rumba Samee",
+    "nameUr": "رمبا سمی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Riyal",
+    "nameUr": "ریال",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Romes",
+    "nameUr": "رومس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Royal Eman",
+    "nameUr": "رائٹل ایمان",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Royal Oud",
+    "nameUr": "رائٹل عود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Romance Trophy",
+    "nameUr": "رومانس ٹرافی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Royal Musk",
+    "nameUr": "رائٹل مسک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Right Disc",
+    "nameUr": "رائٹ ڈس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Royal Blue",
+    "nameUr": "رائٹل بلیو",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Romance Super",
+    "nameUr": "رومانس سپر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Room Room",
+    "nameUr": "روم روم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Zaar Gold",
+    "nameUr": "زار گولڈ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Zard K",
+    "nameUr": "زرد کے",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Zaryun",
+    "nameUr": "زریون",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 6,
+    "name": "Zarya",
+    "nameUr": "زریا",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Safari",
+    "nameUr": "سفاری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Silver Kurt",
+    "nameUr": "سلور کرٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sultan ul Khaleej",
+    "nameUr": "سلطان الخلیج",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sultan Makkah",
+    "nameUr": "سلطان مکہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sultan Tayyab",
+    "nameUr": "سلطان طیب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sultan Kashmir",
+    "nameUr": "سلطان کشمیر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sultan Arab",
+    "nameUr": "سلطان عرب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sultan Madina",
+    "nameUr": "سلطان مدینہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "CK One",
+    "nameUr": "سی کے ون",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sigdores",
+    "nameUr": "سیگڈورس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Star",
+    "nameUr": "سٹار",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sulaiman Oud",
+    "nameUr": "سلیمان عود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sulaiman Musk",
+    "nameUr": "سلیمان مسک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Salma Musk",
+    "nameUr": "سلیمی مسک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Samreen Al Arab",
+    "nameUr": "سمرین العرب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Samreen",
+    "nameUr": "سمرین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sweet",
+    "nameUr": "سوئٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Secret Lady",
+    "nameUr": "سکرٹ لیڈی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sawan Service",
+    "nameUr": "سوان سروس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Shams Saudi",
+    "nameUr": "شمس سعودی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Shams Dubai",
+    "nameUr": "شمس دبی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Shameer K",
+    "nameUr": "شمیر کے",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Shama Azan",
+    "nameUr": "شمع اذن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Fetish Blue",
+    "nameUr": "فیتش بلیو",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Venetian Mirage",
+    "nameUr": "وینیشین میرج",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Shama Zahri",
+    "nameUr": "شامہ زہری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Shabab ul Muammar",
+    "nameUr": "شباب المعمر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Shabab Mirage",
+    "nameUr": "شباب میرج",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Shabab Zahri",
+    "nameUr": "شباب زہری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Shabab Al Fusion",
+    "nameUr": "شباب الفیوژن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sarah",
+    "nameUr": "صرح",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sabara",
+    "nameUr": "صبارا",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sandal India",
+    "nameUr": "صندل انڈیا",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Sandal Al Arab",
+    "nameUr": "صندل العرب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Oud Al Barkah",
+    "nameUr": "عود البرکہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Oud Maujud",
+    "nameUr": "عود موجود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Oud ul Zahoor",
+    "nameUr": "عود الزہرہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Oud Drum",
+    "nameUr": "عود ڈرم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Oud G",
+    "nameUr": "عود جی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Oud Seer",
+    "nameUr": "عود سیر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Alisha Rose",
+    "nameUr": "علیشاء روز",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Alisha Gold",
+    "nameUr": "علیشاء گولڈ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Oud Amman",
+    "nameUr": "عود عمان",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Oud Qadeem",
+    "nameUr": "عود قدیم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Oud name on the list; confirm if bulk raw or packed bottle"
+  },
+  {
+    "page": 7,
+    "name": "Oud ul Naseem",
+    "nameUr": "عود النسیم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Oud ul Lail",
+    "nameUr": "عود اللیل",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Oud name on the list; confirm if bulk raw or packed bottle"
+  },
+  {
+    "page": 7,
+    "name": "Oud Sabi",
+    "nameUr": "عود صبی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 7,
+    "name": "Oud Maryam",
+    "nameUr": "عود مریم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Oud Tahn",
+    "nameUr": "عود طن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Oud name on the list; confirm if bulk raw or packed bottle"
+  },
+  {
+    "page": 8,
+    "name": "Oud Hussain",
+    "nameUr": "عود حسین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Oud Abraj",
+    "nameUr": "عود ابراج",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Oud name on the list; confirm if bulk raw or packed bottle"
+  },
+  {
+    "page": 8,
+    "name": "Attar K",
+    "nameUr": "عطار کے",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Amber Leather",
+    "nameUr": "عنبر لیدر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Itr Kaaba",
+    "nameUr": "عطر کعبہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Arwah",
+    "nameUr": "عروہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Alaika Gold",
+    "nameUr": "علیکہ گولڈ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Oud Ashabi",
+    "nameUr": "عود اصحابی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Oud Misali",
+    "nameUr": "عود مثالی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Oud name on the list; confirm if bulk raw or packed bottle"
+  },
+  {
+    "page": 8,
+    "name": "Oud Serum",
+    "nameUr": "عود سیرم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Oud name on the list; confirm if bulk raw or packed bottle"
+  },
+  {
+    "page": 8,
+    "name": "Oud Hindi Aala",
+    "nameUr": "عود ہندی اعلیٰ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Oud name on the list; confirm if bulk raw or packed bottle"
+  },
+  {
+    "page": 8,
+    "name": "Oud Al Afha",
+    "nameUr": "عود الافحہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Amber Ree Dahn",
+    "nameUr": "عنبر ری دھن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Khushk Black",
+    "nameUr": "خوشک بلیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Musk",
+    "nameUr": "مشک",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "tola",
+    "uncertain": false,
+    "note": "Plain musk name; confirm if bulk raw or packed"
+  },
+  {
+    "page": 8,
+    "name": "Miss Way",
+    "nameUr": "مس وے",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Shez K Number",
+    "nameUr": "شیز کے نمبر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Maran Height",
+    "nameUr": "مارن ہائٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Mawan Makkah",
+    "nameUr": "موان مکہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Ferrari Black",
+    "nameUr": "فراری بلیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Mar Anwar",
+    "nameUr": "مار انور",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Faizan Madina",
+    "nameUr": "فیضان مدینہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Qibla tul Wafa",
+    "nameUr": "قبلۃ الوفاء",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Qaid",
+    "nameUr": "قائد",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Oud Qum",
+    "nameUr": "عود قم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Coastal Lab",
+    "nameUr": "کوسٹل لاب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Cartoon",
+    "nameUr": "کراتون",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Kasha Arab",
+    "nameUr": "کشا عرب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Cool white cup",
+    "nameUr": "کول وائٹ کپ",
+    "type": "RAW_MATERIAL",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Packing cup/cap; confirm"
+  },
+  {
+    "page": 8,
+    "name": "Force",
+    "nameUr": "فورس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Light",
+    "nameUr": "لائٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Cool Breeze",
+    "nameUr": "کول بریز",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Cool One",
+    "nameUr": "کول ون",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Caroline Arabia",
+    "nameUr": "کیرولین عربیہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Cool Sabr",
+    "nameUr": "کول صبر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Capri",
+    "nameUr": "کیپری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Cap Talab",
+    "nameUr": "کیپ طلب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Crystal Boutique",
+    "nameUr": "کرسٹل بوتیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 8,
+    "name": "Crystal Zaryab",
+    "nameUr": "کرسٹل زریاب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Globe Night",
+    "nameUr": "گلوب نائٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Gulab India",
+    "nameUr": "گلاب انڈیا",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Globe Oud",
+    "nameUr": "گلوب عود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Globe Gulab",
+    "nameUr": "گلوب گلاب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Globe Maloor",
+    "nameUr": "گلوب ملور",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Globe Koti",
+    "nameUr": "گلوب کوٹی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Gulab Allah",
+    "nameUr": "گلاب اللہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Golden Oud",
+    "nameUr": "گولڈن عود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Crush Mean",
+    "nameUr": "کرش مین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Lucky Sunny",
+    "nameUr": "لکی سنی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Lulu Off White",
+    "nameUr": "لولو آف وائٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Legend White",
+    "nameUr": "لیجنڈ وائٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Lomali",
+    "nameUr": "لومالی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Lailat ul Khamees",
+    "nameUr": "لیلۃ الخمیس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Laik",
+    "nameUr": "لیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Light Blue",
+    "nameUr": "لائٹ بلیو",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Lord France",
+    "nameUr": "لارڈ فرانس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Lovely",
+    "nameUr": "Lovely",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Long",
+    "nameUr": "لونگ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk Al Hamd",
+    "nameUr": "مسک الحمد",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk Asi",
+    "nameUr": "مشک عاصی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk Al Ambari",
+    "nameUr": "مسک العنبری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk Safaq",
+    "nameUr": "مشک صفاق",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Hamd Aski",
+    "nameUr": "محم عسکی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Muhabbat",
+    "nameUr": "محبت",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk Rose",
+    "nameUr": "مسک روز",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk Al Madina",
+    "nameUr": "مسک المدینہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Melancy",
+    "nameUr": "میلینسی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Jidora",
+    "nameUr": "جیدورا",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Motia Saudi",
+    "nameUr": "موتیا سعودی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Mukhallat Shams",
+    "nameUr": "مخلط شمس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Maqam Ibrahim",
+    "nameUr": "مقام ابراہیم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Million Mark",
+    "nameUr": "ملین مارک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Moreena",
+    "nameUr": "مورینہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Mashooq",
+    "nameUr": "معشوق",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Meka",
+    "nameUr": "میکا",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk Al Awali",
+    "nameUr": "مسک العوالی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk Makkah",
+    "nameUr": "مسک مکہ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk India",
+    "nameUr": "مسک انڈیا",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Hawa Dahn ul Oud",
+    "nameUr": "ہوا دھن العود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk Amber Kashmiri",
+    "nameUr": "مسک عنبر کشمیری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 9,
+    "name": "Musk Al Areesh Asli",
+    "nameUr": "مسک العریش اصلی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Meezan",
+    "nameUr": "میزان",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Musk Seeri",
+    "nameUr": "مسک سیری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Mazaq Irfan",
+    "nameUr": "مذاق عرفان",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Mera",
+    "nameUr": "میرا",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Mak Seeri",
+    "nameUr": "مک سیری",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Heart Work",
+    "nameUr": "بیت ورک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Right Flight",
+    "nameUr": "رائٹ فلائٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Night Club",
+    "nameUr": "نائٹ کلب",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Noor Medium",
+    "nameUr": "نور میڈیم",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "One Million",
+    "nameUr": "ون ملین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "White Musk",
+    "nameUr": "وائٹ مسک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Wisal Gold",
+    "nameUr": "وصال گولڈ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Wisal Oud",
+    "nameUr": "وصال عود",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "One Man Show",
+    "nameUr": "ون مین شو",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Versace",
+    "nameUr": "ورساچے",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Versace Rose",
+    "nameUr": "ورساچے روز",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "White Oud Aala",
+    "nameUr": "وائٹ عود اعلیٰ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Oud White",
+    "nameUr": "عود وائٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Amoomi Silver",
+    "nameUr": "عمومی سلور",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Amook Silver",
+    "nameUr": "عموک سلور",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Amook Gold",
+    "nameUr": "عموک گولڈ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Amooko Loose",
+    "nameUr": "عموکو لوس",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Amooko Dahn Black",
+    "nameUr": "عموکو دھن بلیک",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Amooko Dahn Green",
+    "nameUr": "عموکو دھن گرین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Asees Itr Rasasi",
+    "nameUr": "اصیس عطر رصاصی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Jennifer",
+    "nameUr": "جینیفر",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Amardi Blue",
+    "nameUr": "امردی بلو",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Lody White",
+    "nameUr": "لوڈی وائٹ",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Lody Makki",
+    "nameUr": "لوڈی مکی",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "1881",
+    "nameUr": "1881",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "5911",
+    "nameUr": "5911",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "X",
+    "nameUr": "X",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "AM",
+    "nameUr": "AM",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Imperial Blue",
+    "nameUr": "امپیریل بلیو",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Office Fashion",
+    "nameUr": "آفس فیشن",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "9PM",
+    "nameUr": "9PM",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Man",
+    "nameUr": "مین",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "TK 4",
+    "nameUr": "TK 4",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 10,
+    "name": "Oud Noor",
+    "nameUr": "OUD NOOR",
+    "type": "TRADE_ITEM",
+    "segment": "PERFUME",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Named fragrance"
+  },
+  {
+    "page": 11,
+    "name": "Golden cap",
+    "nameUr": "گولڈن کیپ",
+    "type": "RAW_MATERIAL",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing cap"
+  },
+  {
+    "page": 11,
+    "name": "White cap",
+    "nameUr": "وائٹ کیپ",
+    "type": "RAW_MATERIAL",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing cap"
+  },
+  {
+    "page": 11,
+    "name": "Golden lid",
+    "nameUr": "گولڈن ڈھکن",
+    "type": "RAW_MATERIAL",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing lid"
+  },
+  {
+    "page": 11,
+    "name": "White lid",
+    "nameUr": "وائٹ ڈھکن",
+    "type": "RAW_MATERIAL",
+    "segment": "CAPS",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing lid"
+  },
+  {
+    "page": 11,
+    "name": "Perfume bottle",
+    "nameUr": "پرفیوم بوتل",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing bottle"
+  },
+  {
+    "page": 11,
+    "name": "Plain carton",
+    "nameUr": "کارٹن سادہ",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing carton"
+  },
+  {
+    "page": 11,
+    "name": "Light blue carton",
+    "nameUr": "کارٹن لائٹ بلیو",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "pcs",
+    "uncertain": false,
+    "note": "Packing carton"
+  },
+  {
+    "page": 11,
+    "name": "Light carton box",
+    "nameUr": "کارٹن لائٹ ڈبی",
+    "type": "RAW_MATERIAL",
+    "segment": "RAW",
+    "unit": "pcs",
+    "uncertain": true,
+    "note": "Packing box"
+  }
+]

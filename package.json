@@ -16,6 +16,7 @@
     "prisma:push": "prisma db push",
     "seed": "tsx scripts/seed-rbac.ts",
     "seed:erp": "tsx scripts/seed-erp.ts",
+    "seed:onboarding": "tsx scripts/seed-onboarding.ts",
     "hash-pin": "tsx scripts/hash-pin.ts"
   },
   "dependencies": {

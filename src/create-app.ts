@@ -12,6 +12,7 @@ import { cronRouter } from './modules/cron/routes.js';
 import { dashboardRouter } from './modules/dashboard/routes.js';
 import { devicesRouter } from './modules/devices/routes.js';
 import { customersRouter, vendorsRouter } from './modules/parties/routes.js';
+import { onboardingRouter } from './modules/onboarding/routes.js';
 import { productsRouter } from './modules/products/routes.js';
 import { purchasesRouter } from './modules/purchases/routes.js';
 import { reportsRouter } from './modules/reports/routes.js';
@@ -62,6 +63,7 @@ export function createApp() {
   app.use('/v1/bootstrap', bootstrapRouter);
   app.use('/v1/dashboard', dashboardRouter);
   app.use('/v1/products', productsRouter);
+  app.use('/v1/onboarding', onboardingRouter);
   app.use('/v1/inventory', inventoryRouter);
   app.use('/v1/customers', customersRouter);
   app.use('/v1/vendors', vendorsRouter);

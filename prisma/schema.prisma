@@ -476,6 +476,40 @@ model ProductionRun {
   @@map("production_runs")
 }
 
+enum OnboardingStatus {
+  PENDING
+  SAVED
+}
+
+model ProductOnboarding {
+  id             String           @id
+  sortOrder      Int              @default(0) @map("sort_order")
+  sourcePage     Int              @default(0) @map("source_page")
+  name           String           @default("")
+  nameUr         String           @default("") @map("name_ur")
+  sku            String           @default("")
+  segment        ProductSegment
+  type           ProductType
+  unit           String           @default("pcs")
+  salePrice      Int?             @map("sale_price")
+  costPrice      Int?             @map("cost_price")
+  wholesalePrice Int?             @map("wholesale_price")
+  qtyOnHand      Decimal?         @map("qty_on_hand") @db.Decimal(14, 3)
+  lowStockAt     Decimal?         @map("low_stock_at") @db.Decimal(14, 3)
+  barcode        String?
+  sizeLabel      String           @default("") @map("size_label")
+  note           String           @default("")
+  uncertain      Boolean          @default(false)
+  status         OnboardingStatus @default(PENDING)
+  productId      String?          @map("product_id")
+  createdAt      DateTime         @default(now()) @map("created_at")
+  updatedAt      DateTime         @updatedAt @map("updated_at")
+
+  @@index([status, sortOrder])
+  @@index([type])
+  @@map("product_onboarding")
+}
+
 enum DayCloseStatus {
   CLOSED
   REOPENED

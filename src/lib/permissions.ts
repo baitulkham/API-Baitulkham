@@ -24,6 +24,7 @@ export const PERMISSIONS: readonly PermissionDef[] = [
   { key: 'reports', name: 'Reports', nameUr: 'رپورٹس', kind: 'MENU', groupKey: 'shop', sortOrder: 110 },
   { key: 'closing', name: 'Day closing', nameUr: 'دن بند', kind: 'MENU', groupKey: 'shop', sortOrder: 112 },
   { key: 'settings', name: 'Settings', nameUr: 'ترتیبات', kind: 'MENU', groupKey: 'admin', sortOrder: 115 },
+  { key: 'onboarding', name: 'Onboarding', nameUr: 'آن بورڈنگ', kind: 'MENU', groupKey: 'admin', sortOrder: 118 },
   { key: 'users', name: 'Users', nameUr: 'صارفین', kind: 'MENU', groupKey: 'admin', sortOrder: 120 },
   { key: 'roles', name: 'Roles & access', nameUr: 'رولز', kind: 'MENU', groupKey: 'admin', sortOrder: 130 },
   { key: 'sales.create', name: 'Create sale', nameUr: 'سیل لکھیں', kind: 'FEATURE', groupKey: 'sales', sortOrder: 200 },
