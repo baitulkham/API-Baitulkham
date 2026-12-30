@@ -1,11 +1,8 @@
 import { Router } from 'express';
-import { invalidateCatalogs } from '../../lib/cache.js';
 import { badRequest, conflict, notFound } from '../../lib/errors.js';
 import { asyncHandler } from '../../lib/http.js';
 import { newId } from '../../lib/ids.js';
-import { createProductWithOpening } from '../../lib/posting.js';
 import { prisma } from '../../lib/prisma.js';
-import { mapProduct } from '../../lib/shop-map.js';
 import {
   asRecord,
   idParam,
@@ -14,7 +11,6 @@ import {
   productType,
   qtyNonNeg,
   segment,
-  str,
 } from '../../lib/validate.js';
 import { requirePermission } from '../../middleware/auth.js';
 
@@ -27,8 +23,8 @@ function mapRow(row: {
   name: string;
   nameUr: string;
   sku: string;
-  segment: string;
-  type: string;
+  segment: string | null;
+  type: string | null;
   unit: string;
   salePrice: number | null;
   costPrice: number | null;
@@ -49,8 +45,8 @@ function mapRow(row: {
     name: row.name,
     nameUr: row.nameUr,
     sku: row.sku,
-    segment: row.segment,
-    type: row.type,
+    segment: row.segment ?? '',
+    type: row.type ?? '',
     unit: row.unit,
     salePrice: row.salePrice,
     costPrice: row.costPrice,
@@ -76,14 +72,24 @@ function optionalQty(value: unknown, field: string): number | null {
   return qtyNonNeg(value, field);
 }
 
+function optionalSegment(value: unknown) {
+  if (value == null || value === '') return null;
+  return segment(value);
+}
+
+function optionalType(value: unknown) {
+  if (value == null || value === '') return null;
+  return productType(value);
+}
+
 function readDraft(body: Record<string, unknown>) {
   return {
     name: optionalStr(body.name, 'name', 120),
     nameUr: optionalStr(body.nameUr, 'nameUr', 120),
     sku: optionalStr(body.sku, 'sku', 40),
-    segment: segment(body.segment),
-    type: productType(body.type),
-    unit: str(body.unit ?? 'pcs', 'unit', { max: 20 }),
+    segment: optionalSegment(body.segment),
+    type: optionalType(body.type),
+    unit: optionalStr(body.unit, 'unit', 20),
     salePrice: optionalInt(body.salePrice, 'salePrice'),
     costPrice: optionalInt(body.costPrice, 'costPrice'),
     wholesalePrice: optionalInt(body.wholesalePrice, 'wholesalePrice'),
@@ -116,9 +122,9 @@ onboardingRouter.post(
       name: '',
       nameUr: '',
       sku: '',
-      segment: 'PERFUME',
-      type: 'TRADE_ITEM',
-      unit: 'pcs',
+      segment: '',
+      type: '',
+      unit: '',
       ...body,
     });
     const last = await prisma().productOnboarding.findFirst({
@@ -169,43 +175,22 @@ onboardingRouter.post(
     if (!draft.name.trim()) throw badRequest('English name is required');
     if (!draft.nameUr.trim()) throw badRequest('Urdu name is required');
     if (!draft.sku.trim()) throw badRequest('SKU is required');
+    if (!draft.type) throw badRequest('Type is required');
+    if (!draft.segment) throw badRequest('Segment is required');
+    if (!draft.unit.trim()) throw badRequest('Unit is required');
     if (draft.qtyOnHand == null) throw badRequest('Quantity is required');
     if (draft.costPrice == null) throw badRequest('Cost price is required');
     if (draft.salePrice == null) throw badRequest('Sale price is required');
-
-    const skuTaken = await prisma().product.findUnique({ where: { sku: draft.sku } });
-    if (skuTaken) throw conflict('SKU already used');
-    if (draft.barcode) {
-      const barcodeTaken = await prisma().product.findFirst({ where: { barcode: draft.barcode } });
-      if (barcodeTaken) throw conflict('Barcode already used');
-    }
-
-    const product = await createProductWithOpening({
-      name: draft.name,
-      nameUr: draft.nameUr,
-      sku: draft.sku,
-      segment: draft.segment,
-      type: draft.type,
-      unit: draft.unit,
-      salePrice: draft.salePrice,
-      costPrice: draft.costPrice,
-      qtyOnHand: draft.qtyOnHand,
-      lowStockAt: draft.lowStockAt ?? 0,
-      barcode: draft.barcode,
-      wholesalePrice: draft.wholesalePrice ?? 0,
-      sizeLabel: draft.sizeLabel,
-    });
 
     const row = await prisma().productOnboarding.update({
       where: { id },
       data: {
         ...draft,
         status: 'SAVED',
-        productId: product.id,
+        productId: null,
         uncertain: false,
       },
     });
-    await invalidateCatalogs('products', 'dash');
-    res.json({ row: mapRow(row), product: mapProduct(product) });
+    res.json({ row: mapRow(row) });
   }),
 );

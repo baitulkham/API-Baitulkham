@@ -488,9 +488,9 @@ model ProductOnboarding {
   name           String           @default("")
   nameUr         String           @default("") @map("name_ur")
   sku            String           @default("")
-  segment        ProductSegment
-  type           ProductType
-  unit           String           @default("pcs")
+  segment        ProductSegment?
+  type           ProductType?
+  unit           String           @default("")
   salePrice      Int?             @map("sale_price")
   costPrice      Int?             @map("cost_price")
   wholesalePrice Int?             @map("wholesale_price")
